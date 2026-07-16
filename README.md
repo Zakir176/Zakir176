@@ -1,8 +1,10 @@
-<h1 align="center">👋 I’m Zakir Motala</h1>
-<h3 align="center">🧠 Systems Architect & Full-Stack Developer</h3>
-<h3 align="center"> Building scalable systems (FinTech, Media, Automation)</h3>
-<h3 align="center"> Speaker · Intern at Uniplexity AI · Open Source Contributor</h3>
+<h1 align="center">Zakir Motala</h1>
 
+<p align="center">
+  <strong>Systems-Focused Full-Stack Developer</strong><br/>
+  FinTech · AI Systems · Real-Time Platforms<br/>
+  Speaker · Intern at Uniplexity AI · Vue.js Core Contributor
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Zakir176&label=Profile+views&color=0e75b6&style=flat" alt="Profile views"/>
@@ -10,50 +12,52 @@
 
 ---
 
-### 💼 Who I Am
+### Who I Am
 
-I design and build real-world systems — from fintech platforms to media tools — with a focus on scalability, clean architecture, and practical impact.  
-My approach is rooted in **systems thinking** — moving beyond simple interfaces to design data-driven pipelines, secure backend architectures, and high-performance frontend modules.
+I build production-grade systems — from AI-powered livestock monitoring platforms to ZRA-compliant fintech tools — with a focus on clean architecture, scalable APIs, and real-world impact.
 
-Right now? I am interning at **Uniplexity AI** building production-scale ERP modules, following a successful tenure at **Codeveda Technologies** focused on Vue.js UI design and CRUD orchestration. I am also an active contributor to **Vue.js core**.
+My background spans full-stack development, system design, and developer advocacy. I have interned at **Uniplexity AI** building production ERP modules, spoken at the **.NET Conference Zambia** and **GitHub Copilot Dev Days**, and contributed to **Vue.js core**.
 
----
-
-### 🎤 Speaking & Open Source
-
-- 🎤 **[Speaker — .NET Conference Zambia](https://www.linkedin.com/posts/zakir-motala-7b824b23a_dotnetconf2025-dotnet-dotnetmaui-activity-7419826543507505152--QY5)**: Shared insights on scalable .NET architectures and cross-platform development.
-- 🎤 **[Speaker — GitHub Copilot Dev Days](https://www.linkedin.com/posts/zakir-motala-7b824b23a_githubcopilot-ai-developers-activity-7441408150358016000-HlxV)**: Demonstrated AI-assisted developer workflows and prompt engineering for systems.
-- 🌍 **[Open Source Contributor — Vue.js](https://github.com/vuejs/core/pull/14652)**: Actively contributing to the ecosystem and helping make complex concepts accessible.
+Currently a second-year Computer Science student at Copperbelt University, active builder.
 
 ---
 
-### ⚡ Technical Expertise
+### Speaking & Open Source
+
+- 🎤 **[.NET Conference Zambia](https://www.linkedin.com/posts/zakir-motala-7b824b23a_dotnetconf2025-dotnet-dotnetmaui-activity-7419826543507505152--QY5)** — Scalable .NET architectures and cross-platform development
+- 🎤 **[GitHub Copilot Dev Days](https://www.linkedin.com/posts/zakir-motala-7b824b23a_githubcopilot-ai-developers-activity-7441408150358016000-HlxV)** — AI-assisted developer workflows and prompt engineering
+- 🌍 **[Vue.js Core Contributor](https://github.com/vuejs/core/pull/14652)** — Active contributor to the Vue.js ecosystem
+
+---
+
+### Technical Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,cpp,cs,python,dotnet,vue,js,ts,html,css,tailwind,vuetify,mysql,php,fastapi,figma,postman,vscode,git" />
+  <img src="https://skillicons.dev/icons?i=vue,ts,python,dotnet,fastapi,cs,js,html,css,tailwind,mysql,figma,postman,vscode,git" />
 </p>
 
-- **Frontend Architecture**: Building responsive, high-performance interfaces (Vue.js, TypeScript).
-- **Backend & APIs**: Designing robust RESTful services and database schemas that scale. Experts in the **.NET** ecosystem.
-- **System Design**: Architecture, Documentation & Optimization.
+**Frontend**: Vue 3, TypeScript, Tailwind CSS, Vuetify — component architecture and performance-focused UI  
+**Backend**: FastAPI, .NET, RESTful API design, PostgreSQL, JWT auth  
+**Systems**: Architecture documentation, rules engines, real-time WebSockets, CI/CD, Vercel + Railway deployments
 
 ---
 
-### 🚀 Featured Systems & Projects
+### Projects
 
-| Project | Description | Role/Stack |
-|---------|-------------|------------|
-| **[AlphaJournal](https://github.com/Zakir176/AlphaJournal)** | Modern journal reflecting best practices in CRUD operations and Vue.js UI design. | Vue.js · UI/UX |
-| **[StreamOS](https://github.com/Zakir176/StreamOS)** | Private media streaming OS with automated indexing pipeline & multi-profile isolation. | System Architecture |
-| **[Pickr](https://github.com/Zakir176/Pickr)** | Mobile-first smart curation tool detecting quality issues & duplicates natively. | Mobile/AI |
-| **[Aura Vibe](https://github.com/Zakir176/AURA-VIBE)** | Collaborative DJ platform with real-time syncing and WebSockets. | [GitHub](https://github.com/Zakir176/AURA-VIBE) • [Live Demo](https://aura-vibe.vercel.app/) |
-| **[UB App](http://uniplexitybusiness.com/)** | AI-Powered POS designed for ZRA compliance with smart invoice support. | Full-Stack |
-| **[BAS](https://github.com/Zakir176/BAS-Web)** | Barcode Attendance System replacing paper logs with synchronized real-time dashboards. | Frontend / Backend |
-| **[Apartex](https://github.com/Zakir176/Apartex)** | Full-stack booking platform for property listings mapping and real-time availability. | Full-Stack |
+| Project | What it does | Stack |
+|---------|-------------|-------|
+| **[AgriSense AI](https://github.com/Zakir176/AgriSense-AI)** | AI poultry farm monitoring: YOLOv8 flock detection, health alerts, offline-first PWA | FastAPI · Vue 3 · YOLOv8 · PostgreSQL |
+| **[Aura Vibe](https://github.com/Zakir176/AURA-VIBE)** — [Live](https://aura-vibe.vercel.app/) | Collaborative DJ platform with real-time song queuing and WebSocket sync | Vue 3 · Node.js · WebSockets |
+| **[Pickr](https://github.com/Zakir176/Pickr)** | Mobile-first photo curation tool: blur detection, duplicate flagging, quality scoring | Python · FastAPI · Vue 3 |
+| **[StreamOS](https://github.com/Zakir176/StreamOS)** | Local media streaming OS with automated indexing pipeline and multi-profile isolation | Vue 3 · FastAPI |
+| **[Tajweed Coach](https://tajweedcoach.vercel.app/)** | AI Quran recitation coach: Whisper transcription + LLM feedback, 3–5s response time | FastAPI · Groq · Vue 3 · Redis |
+| **[UB App](http://uniplexitybusiness.com/)** | AI-powered POS with ZRA-compliant invoicing for Zambian SMEs | Full-Stack · .NET |
+| **[Apartex](https://github.com/Zakir176/Apartex)** | Full-stack apartment booking platform with real-time availability and property listings | FastAPI · Vue 3 · PostgreSQL |
+| **[BAS](https://github.com/Zakir176/BAS-Web)** | Barcode attendance system replacing paper logs with real-time dashboards | Vue 3 · Backend |
 
 ---
 
-### 📈 GitHub Stats
+### GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Zakir176&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
@@ -70,17 +74,7 @@ Right now? I am interning at **Uniplexity AI** building production-scale ERP mod
 
 ---
 
-### 🎮 Outside of Code
-
-While I am heavily focused on tech, I also enjoy:
-- 🧠 Learning about behavioral psychology & strategic thinking  
-- 📈 Forex trading & algorithmic automation  
-- 🎧 Curating music (lo-fi, amapiano, trap)
-- ✍️ Writing reflections on tech mastery and systems engineering
-
----
-
-### 🤝 Let’s Connect
+### Let's Connect
 
 <p align="left">
   <a href="https://linkedin.com/in/zakir-motala" target="_blank">
@@ -88,5 +82,5 @@ While I am heavily focused on tech, I also enjoy:
   </a>
 </p>
 
-📫 Email: **zakirhusseinmotala76@gmail.com**  
-🌐 Portfolio: **[zakir176.github.io/PortfolioWebsite](https://zakir176.github.io/PortfolioWebsite/)**
+📫 **zakirhusseinmotala76@gmail.com**  
+🌐 **[zakir176.github.io/PortfolioWebsite](https://zakir176.github.io/PortfolioWebsite/)**
