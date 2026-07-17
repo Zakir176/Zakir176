@@ -46,7 +46,7 @@ Currently a second-year Computer Science student at Copperbelt University, activ
 
 | Project | What it does | Stack |
 |---------|-------------|-------|
-| **[AgriSense AI](https://github.com/Zakir176/AgriSense-AI)** | AI poultry farm monitoring: YOLOv8 flock detection, health alerts, offline-first PWA | FastAPI · Vue 3 · YOLOv8 · PostgreSQL |
+| **[AgriSense AI](https://github.com/Zakir176/AgriSense-AI-)** | AI poultry farm monitoring: YOLOv8 flock detection, health alerts, offline-first PWA | FastAPI · Vue 3 · YOLOv8 · PostgreSQL |
 | **[Aura Vibe](https://github.com/Zakir176/AURA-VIBE)** — [Live](https://aura-vibe.vercel.app/) | Collaborative DJ platform with real-time song queuing and WebSocket sync | Vue 3 · Node.js · WebSockets |
 | **[Pickr](https://github.com/Zakir176/Pickr)** | Mobile-first photo curation tool: blur detection, duplicate flagging, quality scoring | Python · FastAPI · Vue 3 |
 | **[StreamOS](https://github.com/Zakir176/StreamOS)** | Local media streaming OS with automated indexing pipeline and multi-profile isolation | Vue 3 · FastAPI |
