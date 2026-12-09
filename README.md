@@ -1,7 +1,7 @@
 <h1 align="center">👋 I’m Zakir Motala</h1>
 <h3 align="center">🧠 Systems Architect & Full-Stack Developer</h3>
 <h3 align="center"> Building scalable systems (FinTech, Media, Automation)</h3>
-<h3 align="center"> Speaker · Intern at Uniplexity AI · Open Source Contributor</h3>
+<h3 align="center"> Speaker · ZICTA · Open Source Contributor</h3>
 
 
 <p align="center">
